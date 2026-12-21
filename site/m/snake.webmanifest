@@ -1,0 +1,30 @@
+{
+ "id": "/g/snake.html",
+ "name": "Snake",
+ "short_name": "Snake",
+ "description": "Snake · Juegos",
+ "start_url": "/g/snake.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1220",
+ "theme_color": "#0f1220",
+ "icons": [
+  {
+   "src": "/icons/snake-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/snake-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/snake-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

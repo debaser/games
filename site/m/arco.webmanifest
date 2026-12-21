@@ -1,0 +1,30 @@
+{
+ "id": "/g/arco.html",
+ "name": "Tiro con arco",
+ "short_name": "Tiro con arco",
+ "description": "Tiro con arco · Juegos",
+ "start_url": "/g/arco.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1220",
+ "theme_color": "#0f1220",
+ "icons": [
+  {
+   "src": "/icons/arco-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/arco-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/arco-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

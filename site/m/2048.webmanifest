@@ -1,0 +1,30 @@
+{
+ "id": "/g/2048.html",
+ "name": "2048",
+ "short_name": "2048",
+ "description": "2048 · Juegos",
+ "start_url": "/g/2048.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1220",
+ "theme_color": "#0f1220",
+ "icons": [
+  {
+   "src": "/icons/2048-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/2048-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/2048-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "/g/impostor.html",
+ "name": "El Impostor",
+ "short_name": "El Impostor",
+ "description": "El Impostor · Juegos",
+ "start_url": "/g/impostor.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1220",
+ "theme_color": "#0f1220",
+ "icons": [
+  {
+   "src": "/icons/impostor-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/impostor-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/impostor-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

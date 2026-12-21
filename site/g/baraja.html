@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b2a22"><title>Baraja española</title>
+<link rel="manifest" href="/m/baraja.webmanifest"><link rel="apple-touch-icon" href="/icons/baraja-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Baraja">
+<link rel="stylesheet" href="../style.css?v=10"><link rel="stylesheet" href="baraja.css?v=6"></head><body class="bj">
+<header><a href="../">← Juegos</a><h1>Baraja española</h1><button id="inst" class="instbtn" hidden title="Instalar">Instalar</button></header>
+<main>
+<section id="home">
+ <div class="hero"><div class="fan" id="fan"></div><p>¿Sin cartas en la playa? Cada uno ve las suyas en su móvil.</p></div>
+ <div class="panel">
+  <div class="chips"><span class="chip on">Mus</span></div>
+  <label class="lb">Tu nombre<input id="name" maxlength="16" autocomplete="off" autocapitalize="words" placeholder="Ana"></label>
+  <div id="joinInfo" class="hint" hidden></div>
+  <button id="create" class="big">Crear sala</button>
+  <div class="or">o entra con un código</div>
+  <div class="row"><input id="code" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="ABCD"><button id="join">Entrar</button></div>
+  <p class="err" id="err"></p>
+ </div>
+</section>
+<section id="room" hidden>
+ <div class="rbar"><div><small>Sala</small> <b id="rc"></b></div><button id="share" class="ghost">Compartir enlace</button><button id="leave" class="ghost">Salir</button></div>
+ <div id="plist" class="panel plist"></div>
+ <div id="info" class="info"></div>
+ <div id="acts" class="acts"></div>
+ <div id="conn" class="conn" hidden>Reconectando…</div>
+<div id="optm" hidden><div class="box"><div id="optc"></div><button id="optx" class="ghost">Cerrar</button></div></div>
+</section>
+</main>
+<div id="handwrap" hidden><div class="hbar"><span id="hlab"></span><span class="hb"><button id="optb" class="ghost">Opciones</button><button id="shw" class="ghost">Enseñar</button><button id="zoom" class="ghost">Ampliar</button></span></div><div id="hacts"></div><div id="hand"></div></div>
+<script src="cards.js?v=1"></script><script src="../common.js?v=5"></script><script src="baraja.js?v=5"></script></body></html>

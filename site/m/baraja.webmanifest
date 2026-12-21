@@ -1,0 +1,30 @@
+{
+ "id": "/g/baraja.html",
+ "name": "Baraja española",
+ "short_name": "Baraja",
+ "description": "Baraja española · Juegos",
+ "start_url": "/g/baraja.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0b2a22",
+ "theme_color": "#0b2a22",
+ "icons": [
+  {
+   "src": "/icons/baraja-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/baraja-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/baraja-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

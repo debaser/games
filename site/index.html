@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juegos</title>
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Juegos">
+<link rel="stylesheet" href="style.css?v=10"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>"></head><body>
+<header><h1>🎮 Juegos</h1><button id="inst" hidden>Instalar</button></header>
+<div class="grid" id="g"></div>
+<p class="msg">Pensados para móvil en vertical. Récords en tu navegador.<br><small>v1.0</small></p>
+<script src="common.js?v=5"></script>
+<script>
+[['impostor','🕵️','El Impostor'],['nave','🚀','Nave'],['arco','🏹','Tiro con arco'],['tiro','🔫','Tiro al blanco'],['diana','🎯','Diana'],['stack','🏗️','Torre'],['snake','🐍','Snake'],['2048','🔢','2048'],['memory','🃏','Memory'],['tetris','🧱','Tetris'],['baraja','🎴','Baraja española'],['mines','💣','Buscaminas']].forEach(([id,e,n])=>{
+const b=best(id);g.insertAdjacentHTML('beforeend',`<a class="card" href="g/${id}.html"><div class="e">${e}</div><b>${n}</b><small>${['memory','mines'].includes(id)?(b?'Mejor: '+b+(id=='memory'?' mov.':' s'):'—'):'Récord: '+b}</small></a>`)});
+// memory y mines guardan "menor es mejor" como 1000-x, se muestra abajo
+</script><div id="ihelp" hidden><div class="box"><h3>Instalar como app</h3>
+<p><b>Android (Brave / Chrome):</b> menú <b>⋮</b> → <b>Instalar aplicación</b> (o «Añadir a pantalla de inicio»).</p>
+<p><b>iPhone (Safari):</b> botón <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>.</p>
+<button id="iclose">Entendido</button></div></div>
+<script>
+(()=>{const b=document.getElementById('inst'),hp=document.getElementById('ihelp');let ev=null;
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
+b.hidden=false;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
+addEventListener('appinstalled',()=>{b.hidden=true;ev=null});
+b.onclick=async()=>{if(ev){ev.prompt();await ev.userChoice;ev=null}else hp.hidden=false};
+document.getElementById('iclose').onclick=()=>hp.hidden=true;hp.onclick=e=>{if(e.target==hp)hp.hidden=true}})();
+</script></body></html>

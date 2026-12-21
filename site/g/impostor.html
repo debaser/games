@@ -1,0 +1,54 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#120a24"><title>El Impostor</title>
+<link rel="manifest" href="/m/impostor.webmanifest"><link rel="apple-touch-icon" href="/icons/impostor-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="El Impostor">
+<link rel="stylesheet" href="impostor.css?v=16"></head><body>
+<div class="bgfx"></div>
+<header class="topbar"><a class="home" href="../">← Juegos</a><button id="inst" class="instbtn" hidden title="Instalar">Instalar</button></header>
+<main>
+<section id="setup" class="sec on">
+ <div class="hero"><div class="logo">🕵️</div><h1>EL IMPOSTOR</h1><p>Uno de vosotros no sabe la palabra. ¿Lo descubriréis?</p></div>
+ <div class="panel">
+  <h2><span>👥</span> Jugadores <em id="cnt">0</em></h2>
+  <textarea id="names" rows="6" placeholder="Un nombre por línea&#10;Ana&#10;Luis&#10;Marta…" spellcheck="false" autocapitalize="words"></textarea>
+  <p class="hint" id="nh">Mínimo 3, máximo 20.</p>
+ </div>
+ <div class="panel">
+  <h2><span>🎭</span> Impostores</h2>
+  <div class="step"><button id="m">−</button><div class="num" id="ni">1</div><button id="p">+</button><span class="hint" id="ih"></span></div>
+  <label class="sw" id="knowRow"><input type="checkbox" id="know"><span class="track"><i></i></span><span class="swt"><b>Se conocen entre ellos</b><small id="knowH"></small></span></label>
+ </div>
+ <div class="panel">
+  <h2><span>🗂️</span> Categorías <button class="mini" id="all">Todas</button></h2>
+  <div class="tiles" id="tiles"></div>
+  <textarea id="custom" rows="4" placeholder="Tus palabras, separadas por comas o una por línea" style="display:none"></textarea>
+  <p class="hint" id="wc"></p>
+ </div>
+</section>
+
+<section id="list" class="sec">
+ <div class="hero small"><h1>Pasad el móvil</h1><p>Toca tu nombre, mira tu carta en secreto y pulsa «Continuar».</p></div>
+ <div class="names" id="plist"></div>
+ <button class="cta" id="start" style="display:none">¡TODOS LISTOS!</button>
+ <button class="ghost" id="back1">Cancelar</button>
+</section>
+
+<section id="cardS" class="sec">
+ <div class="flip" id="flip"><div class="face front"><div class="av" id="fav"></div><div class="who" id="fwho"></div><div class="tap">Toca la carta para verla</div><div class="hint">Que nadie más mire la pantalla 👀</div></div><div class="face back" id="back"></div></div>
+ <button class="cta" id="cont" style="visibility:hidden">CONTINUAR</button>
+</section>
+
+<section id="play" class="sec">
+ <div class="hero small"><div class="logo">💬</div><h1>¡A jugar!</h1></div>
+ <div class="panel"><div style="text-align:center;margin:0 0 14px"><div style="opacity:.7;font-size:.85em">Empieza hablando</div><div id="firstN" style="font-size:1.8em;font-weight:800;margin-top:4px"></div></div><p class="rule" style="text-align:center">Ya conocéis vuestro papel. ¡Empezad a hablar! Cuando queráis saber quién era el impostor, pulsad el botón.</p></div>
+ <button class="cta danger" id="rv">REVELAR AL IMPOSTOR</button>
+</section>
+
+<section id="res" class="sec">
+ <div class="hero small"><h1 id="rt"></h1></div>
+ <div class="resCard" id="rc"></div>
+ <p class="hint center">Si pillan al impostor, aún puede intentar adivinar la palabra para salvarse.</p>
+ <button class="cta" id="again">OTRA RONDA</button>
+ <button class="ghost" id="settings">Cambiar jugadores o ajustes</button>
+</section>
+</main>
+<div class="bar" id="bar"><div class="in"><div class="err" id="err"></div><div class="sum" id="sum"></div><button class="cta" id="go">EMPEZAR</button></div></div>
+<script src="../common.js?v=5"></script><script src="impostor-words.js?v=1"></script><script src="impostor-words2.js?v=4"></script><script src="impostor.js?v=12"></script></body></html>

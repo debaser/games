@@ -1,0 +1,30 @@
+{
+ "id": "/g/tiro.html",
+ "name": "Tiro al blanco",
+ "short_name": "Tiro al blanco",
+ "description": "Tiro al blanco · Juegos",
+ "start_url": "/g/tiro.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1220",
+ "theme_color": "#0f1220",
+ "icons": [
+  {
+   "src": "/icons/tiro-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/tiro-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/tiro-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
