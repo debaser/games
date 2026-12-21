@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0f1220"><title>Tetris</title>
+<link rel="manifest" href="/m/tetris.webmanifest"><link rel="apple-touch-icon" href="/icons/tetris-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tetris">
+<link rel="stylesheet" href="../style.css?v=10"><style>
+#menu{position:fixed;left:0;right:0;top:53px;bottom:0;z-index:14;background:rgba(10,13,26,.97);overflow:auto;display:flex;justify-content:center;padding:14px}
+#menu[hidden]{display:none}.mbox{width:100%;max-width:420px;text-align:center}
+.mbox h2{margin:6px 0 12px;font-size:30px;letter-spacing:4px;background:linear-gradient(90deg,#22d3ee,#c084fc,#f87171);-webkit-background-clip:text;color:transparent}
+.mbox h3{margin:16px 0 8px;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a5b4fc}
+.mbox p{color:#c9cdea;font-size:14px;margin:8px 0}.mbox .rec{color:#8a90b8;font-size:13px}
+.seg{display:flex;gap:8px}.seg button{flex:1}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+#menu button{background:#1a1f36;border:1px solid #2a3050;color:#e8eaf6;border-radius:12px;padding:12px 0;font-size:17px;font-weight:700;min-height:46px}
+#menu button.on{background:linear-gradient(135deg,#7c5cff,#ec4899);border-color:transparent;color:#fff}
+#menu #menu button.hc{position:relative}#menu button.hc::after{content:"";position:absolute;top:5px;right:6px;width:6px;height:6px;border-radius:50%;background:#facc15}
+#play{background:linear-gradient(135deg,#7c5cff,#ec4899);border:0;color:#fff;width:100%;margin-top:20px;font-size:20px!important;letter-spacing:2px;padding:16px 0!important}
+body.game{background:#05060f}
+.hud{display:flex;align-items:stretch;justify-content:center;gap:8px;padding:8px 10px 6px;font-family:"Courier New",monospace;font-weight:700}
+.pnl{background:#1b2468;border:3px solid #9d94d6;border-color:#c9c2f0 #6b60a8 #6b60a8 #c9c2f0;color:#fff;text-align:center;padding:4px 10px;display:flex;flex-direction:column;justify-content:center;min-width:76px;line-height:1.1}
+.pnl small{font-size:11px;letter-spacing:1px}.pnl b{font-size:26px;color:#ef4444}
+.pnl.lf{flex-direction:row;gap:8px;align-items:center;min-width:140px;justify-content:center}.pnl.lf span{font-size:12px;text-align:left;letter-spacing:1px}
+.pnl.lf.low b{animation:blk .5s steps(1) infinite}@keyframes blk{50%{color:#fff}}
+.nxt{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#ef4444;font-size:11px;letter-spacing:1px;min-width:64px}
+#nx{width:56px;height:42px}
+#c{border:9px solid;border-color:#c9c2f0 #6b60a8 #5a4f98 #b3abe6;border-radius:2px;background:#000;box-shadow:0 0 0 2px #05060f,0 8px 24px #000a;height:calc(100dvh - 195px)!important;width:auto!important;max-width:calc(100vw - 30px)!important;aspect-ratio:1/2!important}
+.sc{display:flex;justify-content:center;align-items:center;gap:14px;font-family:"Courier New",monospace;font-weight:700;color:#ef4444;font-size:15px;margin-top:6px;letter-spacing:1px}
+.sc b{color:#fff}.sc button{padding:5px 12px;min-height:0;font-size:13px}.sc #r{padding:5px 12px;min-height:0;font-size:13px}
+.msg{margin:4px 0!important;font-size:12px!important}
+.mbox h2{font-family:Georgia,"Times New Roman",serif;color:#ef4444!important;background:none!important;-webkit-text-fill-color:#ef4444;text-shadow:0 3px 0 #7a1b1b,0 0 18px #ef444466;letter-spacing:6px!important;font-size:40px!important}
+</style></head><body class="game">
+<header><a href="../">← Juegos</a><h1>Tetris</h1><button id="inst" class="instbtn" hidden title="Instalar">Instalar</button></header>
+<div class="hud"><div class="pnl"><small>NIVEL</small><b id="lv">0</b></div><div class="pnl lf"><b id="ln">4</b><span id="lnl">LÍNEAS<br>FALTAN</span></div><div class="nxt"><span>SIGUIENTE</span><canvas id="nx" width="64" height="48"></canvas></div></div><canvas id="c" class="tall" width="240" height="480"></canvas><div class="sc">PUNTOS <b id="s">0</b> RÉCORD <b id="b">0</b> <button id="pz">Pausa</button><button id="r">Menú</button></div><p class="msg">Toca: girar · arrastra a izquierda, derecha o abajo para mover la pieza.</p>
+<div id="menu"><div class="mbox"><h2>TETЯIS</h2><p id="mdesc"></p><h3>Elige nivel</h3><div id="lvls" class="grid5"></div><button id="play">JUGAR</button><p id="rec" class="rec"></p></div></div>
+<script src="../common.js?v=5"></script><script src="tetris.js?v=21"></script></body></html>

@@ -1,0 +1,30 @@
+{
+ "id": "/g/memory.html",
+ "name": "Memory",
+ "short_name": "Memory",
+ "description": "Memory · Juegos",
+ "start_url": "/g/memory.html?app=1",
+ "scope": "/g/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1220",
+ "theme_color": "#0f1220",
+ "icons": [
+  {
+   "src": "/icons/memory-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/memory-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/memory-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
