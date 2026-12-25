@@ -33,7 +33,7 @@ if(withFree.length)pool=withFree[Math.random()*withFree.length|0];
 else{pool=ap[Math.random()*ap.length|0];used=used.filter(w=>!pool.w.includes(w))}
 const us2=new Set(used),free=pool.w.filter(w=>!us2.has(w)),w=free[Math.random()*free.length|0];used.push(w);SV('used',used.slice(-4000));return{word:w,cat:pool.n,emoji:pool.e}}
 function deal(names){const p=pick();if(!p)return false;const idx=names.map((_,i)=>i).sort(()=>Math.random()-.5),im=idx.slice(0,imp);
-G={names,word:p.word,cat:p.cat,emoji:p.emoji,roles:names.map((_,i)=>im.includes(i)),imps:im.map(i=>names[i]),read:names.map(()=>false),cur:-1};return true}
+G={names,word:p.word,cat:p.cat,emoji:p.emoji,roles:names.map((_,i)=>im.includes(i)),imps:im.map(i=>names[i]),read:names.map(()=>false),cur:-1,first:names[Math.random()*names.length|0]};return true}
 function begin(){$('err').textContent='';const names=parse().slice(0,20).sort((a,b)=>a.localeCompare(b,'es',{sensitivity:'base'}));if(names.length<3){$('err').textContent='Hacen falta al menos 3 jugadores (uno por línea)';return}
 if(sel.length===1&&sel[0]=='custom'&&customWords().length<3){$('err').textContent='Escribe al menos 3 palabras propias';return}
 if(!deal(names)){$('err').textContent='Elige alguna categoría';return}drawList();show('list')}
@@ -48,7 +48,7 @@ else{$('back').className='face back';$('back').innerHTML=`<div class="whoS">${es
 $('flip').classList.add('on');$('cont').style.visibility='visible'};
 $('cont').onclick=()=>{G.read[G.cur]=true;$('flip').classList.remove('on');drawList();show('list')};
 $('back1').onclick=()=>show('setup');
-$('start').onclick=()=>{$('rv').textContent='REVELAR AL IMPOSTOR';$('rv').dataset.s='';show('play')};
+$('start').onclick=()=>{$('first').textContent=G.first;$('rv').textContent='REVELAR AL IMPOSTOR';$('rv').dataset.s='';show('play')};
 $('rv').onclick=()=>{if($('rv').dataset.s!='1'){$('rv').dataset.s='1';$('rv').textContent='¿SEGURO? TOCA OTRA VEZ';return}
 $('rt').textContent=G.imps.length>1?'Los impostores eran…':'El impostor era…';
 $('rc').innerHTML=`<div class="lab">${G.imps.length>1?'Impostores':'Impostor'}</div><div class="imps">🕵️ ${G.imps.map(esc).join(' y ')}</div><div class="lab">La palabra era</div><div class="wd">${esc(G.word)}</div><div class="cat">${G.emoji} ${esc(G.cat)}</div>`;show('res')};
